@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-04T08:00:00.478702+01:00",
+  "updated_at": "2026-12-04T08:05:00.477983+01:00",
   "sensors": {
     "indoor_temperature": {
-      "value": 19.1,
+      "value": 19,
       "unit": "°C"
     },
     "outdoor_temperature": {
@@ -14,7 +14,7 @@
       "unit": "%"
     },
     "outdoor_humidity": {
-      "value": 79,
+      "value": 78,
       "unit": "%"
     }
   }

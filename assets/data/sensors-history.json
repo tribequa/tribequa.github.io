@@ -1,27 +1,6 @@
 {
-  "updated_at": "2026-12-08T03:30:00.111131+01:00",
+  "updated_at": "2026-12-08T05:55:00.187753+01:00",
   "points": [
-    {
-      "time": "2026-12-01T03:30:00.401497+01:00",
-      "indoor_temperature": null,
-      "outdoor_temperature": null,
-      "indoor_humidity": null,
-      "outdoor_humidity": null
-    },
-    {
-      "time": "2026-12-01T05:45:00.493038+01:00",
-      "indoor_temperature": null,
-      "outdoor_temperature": null,
-      "indoor_humidity": null,
-      "outdoor_humidity": null
-    },
-    {
-      "time": "2026-12-01T05:50:00.492369+01:00",
-      "indoor_temperature": null,
-      "outdoor_temperature": null,
-      "indoor_humidity": null,
-      "outdoor_humidity": null
-    },
     {
       "time": "2026-12-01T05:55:00.492496+01:00",
       "indoor_temperature": null,
@@ -12695,6 +12674,13 @@
     {
       "time": "2026-12-08T03:30:00.111131+01:00",
       "indoor_temperature": 18.2,
+      "outdoor_temperature": 6,
+      "indoor_humidity": 50.4,
+      "outdoor_humidity": 74.8
+    },
+    {
+      "time": "2026-12-08T05:55:00.187753+01:00",
+      "indoor_temperature": 18.1,
       "outdoor_temperature": 6,
       "indoor_humidity": 50.4,
       "outdoor_humidity": 74.8

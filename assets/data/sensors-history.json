@@ -1,13 +1,6 @@
 {
-  "updated_at": "2026-12-08T15:45:00.187598+01:00",
+  "updated_at": "2026-12-08T15:50:00.188038+01:00",
   "points": [
-    {
-      "time": "2026-12-01T15:45:00.492336+01:00",
-      "indoor_temperature": 18.4,
-      "outdoor_temperature": 12.8,
-      "indoor_humidity": 51.1,
-      "outdoor_humidity": 72.1
-    },
     {
       "time": "2026-12-01T15:50:00.492169+01:00",
       "indoor_temperature": 18.4,
@@ -12683,6 +12676,13 @@
       "indoor_temperature": 21.4,
       "outdoor_temperature": 6.9,
       "indoor_humidity": 44.2,
+      "outdoor_humidity": 71.1
+    },
+    {
+      "time": "2026-12-08T15:50:00.188038+01:00",
+      "indoor_temperature": 21.4,
+      "outdoor_temperature": 6.8,
+      "indoor_humidity": 44.1,
       "outdoor_humidity": 71.1
     }
   ]
